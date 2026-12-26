@@ -1,0 +1,10 @@
+scenario,late_adopter_profit_at_worst_pct,late_adopter_share_at_that_point_pct,ratio,total_profit_gap_2026_2036_deep_pct,total_profit_gap_2026_2036_shallow_pct,early_adopter_peak_profit_pct
+Central case,-59,-17,3.5,38,60,21
+Faster adoption,-49,-9,5.4,42,68,18
+Slower adoption,-61,-16,3.8,33,54,20
+"4.5 bidders per lane, not 6",-44,-12,3.7,30,49,25
+Buying advantage 1%,-63,-19,3.3,40,56,21
+Buying advantage 3%,-55,-14,3.9,36,66,21
+Less business re-tendered,-41,-11,3.7,31,46,15
+Bid cost halved,-50,-17,2.9,33,49,19
+Bid cost doubled,-82,-17,4.8,49,98,25
